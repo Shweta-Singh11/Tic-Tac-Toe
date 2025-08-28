@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #56A3A6;
+    text-align: center;
+}
+
+h2{
+    color: white;
+    padding:50px;
+    font-size: 8vmin;
+}
+.container{
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 160px;
+    width: 160px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4.5px;
+}
+
+.box{
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+    border: none;
+    box-shadow:5px 5px 5px 0px rgb(0 0 0 / 0.3);
+    font-size: 6vmin;
+    color: #0B7A75;
+}
+
+.box:disabled {
+    background-color: #EACAC3;
+    color: black; /* To make X and O visible clearly */
+}
+
+#reset-btn{
+    border-radius: 4.2px;
+    padding: 0.5rem;
+    font-size: 25px;
+    background-color: #E54B4B;
+    color: white;
+    border: none;
+}
+
+#msg{
+    
+    font-size: 5vmin;
+    font-weight: 1000;   
+    color: white;
+}
+
+.msg-container{
+    padding: 30px;
+    height: 50px;
+}
+
+.hide{
+    display: none;
+}
